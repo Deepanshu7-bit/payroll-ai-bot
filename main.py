@@ -7,6 +7,8 @@ from timesheet_service import get_ceo_kpis, get_monthly_payroll, RAW_TIMESHEETS
 from salary_bot import get_employee_salary_summary
 from ai_agent import ask_ceo_ai
 
+import utils.transport
+import utils.session
 # 1. Initialize the FastAPI application
 app = FastAPI(title="NuGenova Payroll Intelligence API - Varun Sharma")
 
